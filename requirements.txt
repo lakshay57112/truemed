@@ -1,0 +1,14 @@
+# core: the graph, the app and the graph view
+relate-db>=1.5.0
+neo4j-viz>=1.14
+streamlit>=1.52
+
+# only needed to rebuild the graph from data/raw (python -m truemed build)
+pdfplumber>=0.11
+
+# optional: the AI agent (needs a Gemini API key) and the MCP server
+google-genai>=1.30
+mcp>=2.0
+
+# tests
+pytest>=8

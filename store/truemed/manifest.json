@@ -1,0 +1,256 @@
+{
+  "format_version": 5,
+  "next_node_id": 267056,
+  "next_rel_id": 822180,
+  "checkpoint_lsn": 181,
+  "commit_ts": 181,
+  "node_parts": [
+    {
+      "path": "nodes/0-1000000-6ed99c8ed124bc4d9094ac6ab19acc1f.parquet",
+      "id_lo": 0,
+      "id_hi": 1000000,
+      "rows": 267056,
+      "bytes": 14189050
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-1000000-51998dc0105098548fe67e7713b3ec18.parquet",
+      "id_lo": 0,
+      "id_hi": 1000000,
+      "rows": 822180,
+      "bytes": 13855278
+    }
+  ],
+  "bytes_per_node": 52.319444345832466,
+  "bytes_per_rel": 15.416063975440606,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "ban_id",
+      "label": "BannedCombo",
+      "property": "id"
+    },
+    {
+      "name": "brand_id",
+      "label": "Brand",
+      "property": "id"
+    },
+    {
+      "name": "brand_names",
+      "label": "Brand",
+      "property": "name#FULLTEXT#brand_names"
+    },
+    {
+      "name": "ceiling_id",
+      "label": "CeilingPrice",
+      "property": "id"
+    },
+    {
+      "name": "generic_code",
+      "label": "Generic",
+      "property": "code"
+    },
+    {
+      "name": "generic_names",
+      "label": "Generic",
+      "property": "name#FULLTEXT#generic_names"
+    },
+    {
+      "name": "maker_name",
+      "label": "Manufacturer",
+      "property": "name"
+    },
+    {
+      "name": "salt_name",
+      "label": "Salt",
+      "property": "name"
+    },
+    {
+      "name": "salt_names",
+      "label": "Salt",
+      "property": "name#FULLTEXT#salt_names"
+    }
+  ],
+  "constraints": [],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "ban_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "BannedCombo"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "brand_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Brand"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "brand_names": {
+        "kind": "Fulltext",
+        "relationship": false,
+        "labels": [
+          "Brand"
+        ],
+        "properties": [
+          "name"
+        ],
+        "with_properties": []
+      },
+      "ceiling_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "CeilingPrice"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "generic_code": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Generic"
+        ],
+        "properties": [
+          "code"
+        ],
+        "with_properties": []
+      },
+      "generic_names": {
+        "kind": "Fulltext",
+        "relationship": false,
+        "labels": [
+          "Generic"
+        ],
+        "properties": [
+          "name"
+        ],
+        "with_properties": []
+      },
+      "maker_name": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Manufacturer"
+        ],
+        "properties": [
+          "name"
+        ],
+        "with_properties": []
+      },
+      "salt_name": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Salt"
+        ],
+        "properties": [
+          "name"
+        ],
+        "with_properties": []
+      },
+      "salt_names": {
+        "kind": "Fulltext",
+        "relationship": false,
+        "labels": [
+          "Salt"
+        ],
+        "properties": [
+          "name"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "ban_id": {},
+      "brand_id": {},
+      "brand_names": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "fulltext.analyzer": {
+              "t": "string",
+              "v": "standard-no-stop-words"
+            },
+            "fulltext.eventually_consistent": {
+              "t": "bool",
+              "v": false
+            }
+          }
+        }
+      },
+      "ceiling_id": {},
+      "generic_code": {},
+      "generic_names": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "fulltext.analyzer": {
+              "t": "string",
+              "v": "standard-no-stop-words"
+            },
+            "fulltext.eventually_consistent": {
+              "t": "bool",
+              "v": false
+            }
+          }
+        }
+      },
+      "maker_name": {},
+      "salt_name": {},
+      "salt_names": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "fulltext.analyzer": {
+              "t": "string",
+              "v": "standard-no-stop-words"
+            },
+            "fulltext.eventually_consistent": {
+              "t": "bool",
+              "v": false
+            }
+          }
+        }
+      }
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}

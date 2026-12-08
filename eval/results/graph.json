@@ -1,0 +1,521 @@
+{
+ "summary": {
+  "mode": "graph",
+  "n": 30,
+  "correct": 30,
+  "evidence_correct": 30,
+  "by_kind": {
+   "ban": "16/16",
+   "generic": "8/8",
+   "cap": "6/6"
+  }
+ },
+ "rows": [
+  {
+   "id": "ban-01",
+   "kind": "ban",
+   "brand": "Salvadol P Syrup",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3408 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O.3408 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 4.69,
+   "answer": "Matches a combination banned by CDSCO (S.O.3408 (E), 156 FDCs banned 02.08.2024) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Salvadol P Syrup')-[:CONTAINS]->(:Salt paracetamol 125mg, :Salt aceclofenac 50mg)<-[:INCLUDES]-(:BannedCombo 'Aceclofenac 50mg + Paracetamol 125mg oral liquid' S.O.3408 (E))"
+  },
+  {
+   "id": "ban-02",
+   "kind": "ban",
+   "brand": "Allrite DC Tablet ER",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3387 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O.3387 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.01,
+   "answer": "Matches a combination banned by CDSCO (S.O.3387 (E), 156 FDCs banned 02.08.2024) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Allrite DC Tablet ER')-[:CONTAINS]->(:Salt phenylephrine, :Salt levocetirizine)<-[:INCLUDES]-(:BannedCombo 'Levocetirizine + Phenylephrine HCl' S.O.3387 (E))"
+  },
+  {
+   "id": "ban-03",
+   "kind": "ban",
+   "brand": "Allercet-DC Tablet",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3386 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O.3386 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.05,
+   "answer": "Matches a combination banned by CDSCO (S.O.3386 (E), 156 FDCs banned 02.08.2024) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Allercet-DC Tablet')-[:CONTAINS]->(:Salt phenylephrine, :Salt cetirizine)<-[:INCLUDES]-(:BannedCombo 'Cetirizine HCl + Phenylephrine HCl' S.O.3386 (E))"
+  },
+  {
+   "id": "ban-04",
+   "kind": "ban",
+   "brand": "Androanagen Solution",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3330 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O.3330 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.0,
+   "answer": "Matches a combination banned by CDSCO (S.O.3330 (E), 156 FDCs banned 02.08.2024) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Androanagen Solution')-[:CONTAINS]->(:Salt aminexil, :Salt minoxidil)<-[:INCLUDES]-(:BannedCombo 'Minoxidil +Aminexil' S.O.3330 (E))"
+  },
+  {
+   "id": "ban-05",
+   "kind": "ban",
+   "brand": "Tossex Antitussive Cough Syrup",
+   "expected": {
+    "banned": true,
+    "notification": "S.O. 2398 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O. 2398 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.01,
+   "answer": "Matches a combination banned by CDSCO (S.O. 2398 (E), 14 FDCs banned 02.06.2023) on its full composition. Path: (:Brand 'Tossex Antitussive Cough Syrup')-[:CONTAINS]->(:Salt codeine, :Salt chlorpheniramine)<-[:INCLUDES]-(:BannedCombo 'Chlopheniramine Maleate + Codeine Syrup' S.O. 2398 (E))"
+  },
+  {
+   "id": "ban-06",
+   "kind": "ban",
+   "brand": "Moxbro 500 Capsule",
+   "expected": {
+    "banned": true,
+    "notification": "S.O. 2395 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O. 2395 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.01,
+   "answer": "Matches a combination banned by CDSCO (S.O. 2395 (E), 14 FDCs banned 02.06.2023) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Moxbro 500 Capsule')-[:CONTAINS]->(:Salt bromhexine, :Salt amoxicillin)<-[:INCLUDES]-(:BannedCombo 'Amoxicillin+ Bromhexine' S.O. 2395 (E))"
+  },
+  {
+   "id": "ban-07",
+   "kind": "ban",
+   "brand": "Distaclor PD Drop",
+   "expected": {
+    "banned": true,
+    "notification": "S.O. 3082(E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O. 3082(E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.0,
+   "answer": "Matches a combination banned by CDSCO (S.O. 3082(E), 16 FDCs banned 11.06.2026) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Distaclor PD Drop')-[:CONTAINS]->(:Salt probenecid, :Salt cefadroxil)<-[:INCLUDES]-(:BannedCombo 'Cefadroxyl + Probenecid' S.O. 3082(E))"
+  },
+  {
+   "id": "ban-08",
+   "kind": "ban",
+   "brand": "Mebatic Syrup",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.4684 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O.4684 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.01,
+   "answer": "Matches a combination banned by CDSCO (S.O.4684 (E), Consolidated list as on 22.11.2021) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Mebatic Syrup')-[:CONTAINS]->(:Salt ornidazole, :Salt ofloxacin)<-[:INCLUDES]-(:BannedCombo 'Ofloxacin + Ornidazole Suspension' S.O.4684 (E))"
+  },
+  {
+   "id": "ban-09",
+   "kind": "ban",
+   "brand": "Cefydoc AZ 100mg/125mg Tablet",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.4422 (E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O.4422 (E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.04,
+   "answer": "Matches a combination banned by CDSCO (S.O.4422 (E), Consolidated list as on 22.11.2021) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Cefydoc AZ 100mg/125mg Tablet')-[:CONTAINS]->(:Salt cefixime, :Salt azithromycin)<-[:INCLUDES]-(:BannedCombo 'Azithromycin + Cefixime' S.O.4422 (E))"
+  },
+  {
+   "id": "ban-10",
+   "kind": "ban",
+   "brand": "Spid Tablet",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.4389(E)"
+   },
+   "got": {
+    "banned": true,
+    "notification": "S.O.4389(E)"
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.05,
+   "answer": "Matches a combination banned by CDSCO (S.O.4389(E), Consolidated list as on 22.11.2021) on the ingredients the dataset lists (it shows at most two, so check the pack). Path: (:Brand 'Spid Tablet')-[:CONTAINS]->(:Salt serratiopeptidase, :Salt nimesulide)<-[:INCLUDES]-(:BannedCombo 'Nimesulide + Serratiopeptidase' S.O.4389(E))"
+  },
+  {
+   "id": "ban-11",
+   "kind": "ban",
+   "brand": "Zerodol-P Tablet",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "got": {
+    "banned": false,
+    "notification": null
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.2,
+   "answer": "No match with any CDSCO banned combination."
+  },
+  {
+   "id": "ban-12",
+   "kind": "ban",
+   "brand": "O2 Tablet",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "got": {
+    "banned": false,
+    "notification": null
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.17,
+   "answer": "No match with any CDSCO banned combination."
+  },
+  {
+   "id": "ban-13",
+   "kind": "ban",
+   "brand": "Augmentin 625 Duo Tablet",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "got": {
+    "banned": false,
+    "notification": null
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.18,
+   "answer": "No match with any CDSCO banned combination."
+  },
+  {
+   "id": "ban-14",
+   "kind": "ban",
+   "brand": "Sinarest New Tablet",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "got": {
+    "banned": false,
+    "notification": null
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.06,
+   "answer": "No match with any CDSCO banned combination."
+  },
+  {
+   "id": "ban-15",
+   "kind": "ban",
+   "brand": "Montair-LC Tablet",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "got": {
+    "banned": false,
+    "notification": null
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.07,
+   "answer": "No match with any CDSCO banned combination."
+  },
+  {
+   "id": "ban-16",
+   "kind": "ban",
+   "brand": "Telma-AM Tablet",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "got": {
+    "banned": false,
+    "notification": null
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.05,
+   "answer": "No match with any CDSCO banned combination."
+  },
+  {
+   "id": "gen-17",
+   "kind": "generic",
+   "brand": "Dolo 650 Tablet",
+   "expected": {
+    "drug_code": 511,
+    "mrp": 15.47,
+    "unit_size": "15's"
+   },
+   "got": {
+    "drug_code": 511,
+    "mrp": 15.47
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.05,
+   "answer": "Jan Aushadhi has the same medicine: Paracetamol Tablets IP 650 mg at ₹15.47 for 15's, about 55% cheaper per unit."
+  },
+  {
+   "id": "gen-18",
+   "kind": "generic",
+   "brand": "Augmentin 625 Duo Tablet",
+   "expected": {
+    "drug_code": 39,
+    "mrp": 57.85,
+    "unit_size": "6's"
+   },
+   "got": {
+    "drug_code": 39,
+    "mrp": 57.85
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.18,
+   "answer": "Jan Aushadhi has the same medicine: Amoxycillin 500mg and Potassium Clavulanate 125mg Tablets IP at ₹57.85 for 6's, about 57% cheaper per unit."
+  },
+  {
+   "id": "gen-19",
+   "kind": "generic",
+   "brand": "Pan 40 Tablet",
+   "expected": {
+    "drug_code": 212,
+    "mrp": 12.47,
+    "unit_size": "10's"
+   },
+   "got": {
+    "drug_code": 212,
+    "mrp": 12.47
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.08,
+   "answer": "Jan Aushadhi has the same medicine: Pantoprazole Gastro Resistant Tablets IP 40 mg at ₹12.47 for 10's, about 88% cheaper per unit."
+  },
+  {
+   "id": "gen-20",
+   "kind": "generic",
+   "brand": "Telma 40 Tablet",
+   "expected": {
+    "drug_code": 300,
+    "mrp": 12.38,
+    "unit_size": "10's"
+   },
+   "got": {
+    "drug_code": 300,
+    "mrp": 12.38
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.06,
+   "answer": "Jan Aushadhi has the same medicine: Telmisartan Tablets IP 40mg at ₹12.38 for 10's, about 85% cheaper per unit."
+  },
+  {
+   "id": "gen-21",
+   "kind": "generic",
+   "brand": "Glycomet Tablet",
+   "expected": {
+    "drug_code": 145,
+    "mrp": 6.81,
+    "unit_size": "10's"
+   },
+   "got": {
+    "drug_code": 145,
+    "mrp": 6.81
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.05,
+   "answer": "Jan Aushadhi has the same medicine: Metformin Hydrochloride Tablets IP 500mg at ₹6.81 for 10's, about 64% cheaper per unit."
+  },
+  {
+   "id": "gen-22",
+   "kind": "generic",
+   "brand": "Atorva 10 Tablet",
+   "expected": {
+    "drug_code": 266,
+    "mrp": 9.08,
+    "unit_size": "10's"
+   },
+   "got": {
+    "drug_code": 266,
+    "mrp": 9.08
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 1.64,
+   "answer": "Jan Aushadhi has the same medicine: Atorvastatin Tablets IP 10mg at ₹9.08 for 10's, about 86% cheaper per unit."
+  },
+  {
+   "id": "gen-23",
+   "kind": "generic",
+   "brand": "Montair-LC Tablet",
+   "expected": {
+    "drug_code": 252,
+    "mrp": 20.63,
+    "unit_size": "10's"
+   },
+   "got": {
+    "drug_code": 252,
+    "mrp": 20.63
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.09,
+   "answer": "Jan Aushadhi has the same medicine: Montelukast Sodium 10mg and Levocetirizine 5mg Tablets IP at ₹20.63 for 10's, about 91% cheaper per unit."
+  },
+  {
+   "id": "gen-24",
+   "kind": "generic",
+   "brand": "Azithral 500 Tablet",
+   "expected": {
+    "drug_code": 72,
+    "mrp": 39.38,
+    "unit_size": "3's"
+   },
+   "got": {
+    "drug_code": 72,
+    "mrp": 39.38
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.08,
+   "answer": "Jan Aushadhi has the same medicine: Azithromycin Tablets IP 500 mg at ₹39.38 for 3's, about 50% cheaper per unit."
+  },
+  {
+   "id": "cap-25",
+   "kind": "cap",
+   "brand": "Dolo 650 Tablet",
+   "expected": {
+    "ceiling_rupees": 2.05
+   },
+   "got": {
+    "ceiling_rupees": 2.05
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.09,
+   "answer": "Listed price ₹2.28 per 1 Tablet is within the ceiling of ₹2.05 plus GST (at most ₹2.30) set in S.O. 1575(E)."
+  },
+  {
+   "id": "cap-26",
+   "kind": "cap",
+   "brand": "Augmentin 625 Duo Tablet",
+   "expected": {
+    "ceiling_rupees": 18.74
+   },
+   "got": {
+    "ceiling_rupees": 18.74
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.22,
+   "answer": "Listed price works out to ₹22.34 per 1 Tablet, above the ceiling of ₹18.74 plus GST (at most ₹20.99) set in S.O. 1575(E). The dataset price may be old or the pack size wrong: check the MRP on the pack."
+  },
+  {
+   "id": "cap-27",
+   "kind": "cap",
+   "brand": "Atorva 10 Tablet",
+   "expected": {
+    "ceiling_rupees": 5.09
+   },
+   "got": {
+    "ceiling_rupees": 5.09
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 1.52,
+   "answer": "Listed price works out to ₹6.49 per 1 Tablet, above the ceiling of ₹5.09 plus GST (at most ₹5.70) set in S.O. 1575(E). The dataset price may be old or the pack size wrong: check the MRP on the pack."
+  },
+  {
+   "id": "cap-28",
+   "kind": "cap",
+   "brand": "Glycomet Tablet",
+   "expected": {
+    "ceiling_rupees": 2.07
+   },
+   "got": {
+    "ceiling_rupees": 2.07
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.06,
+   "answer": "Listed price ₹1.87 per 1 Tablet is within the ceiling of ₹2.07 plus GST (at most ₹2.32) set in S.O. 1575(E)."
+  },
+  {
+   "id": "cap-29",
+   "kind": "cap",
+   "brand": "Azithral 500 Tablet",
+   "expected": {
+    "ceiling_rupees": 24.14
+   },
+   "got": {
+    "ceiling_rupees": 24.14
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.09,
+   "answer": "Listed price ₹26.47 per 1 Tablet is within the ceiling of ₹24.14 plus GST (at most ₹27.04) set in S.O. 1575(E)."
+  },
+  {
+   "id": "cap-30",
+   "kind": "cap",
+   "brand": "Amlong Tablet",
+   "expected": {
+    "ceiling_rupees": 2.56
+   },
+   "got": {
+    "ceiling_rupees": 2.56
+   },
+   "correct": true,
+   "evidence_correct": true,
+   "seconds": 0.05,
+   "answer": "Listed price works out to ₹3.24 per 1 Tablet, above the ceiling of ₹2.56 plus GST (at most ₹2.87) set in S.O. 1575(E). The dataset price may be old or the pack size wrong: check the MRP on the pack."
+  }
+ ]
+}

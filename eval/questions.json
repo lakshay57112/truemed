@@ -1,0 +1,337 @@
+{
+ "about": "30 questions with answers from the official sources (not from TrueMed's graph). Ban answers: CDSCO lists; generic answers: Jan Aushadhi MRP list; ceiling answers: NPPA S.O. 1575(E).",
+ "questions": [
+  {
+   "id": "ban-01",
+   "kind": "ban",
+   "brand": "Salvadol P Syrup",
+   "question": "Salvadol P Syrup is sold in India as aceclofenac 50mg + paracetamol 125mg per 5 ml (oral suspension). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3408 (E)"
+   },
+   "source": "156 FDCs banned 02.08.2024"
+  },
+  {
+   "id": "ban-02",
+   "kind": "ban",
+   "brand": "Allrite DC Tablet ER",
+   "question": "Allrite DC Tablet ER is sold in India as levocetirizine 5mg + phenylephrine 20mg (extended-release tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3387 (E)"
+   },
+   "source": "156 FDCs banned 02.08.2024"
+  },
+  {
+   "id": "ban-03",
+   "kind": "ban",
+   "brand": "Allercet-DC Tablet",
+   "question": "Allercet-DC Tablet is sold in India as cetirizine 10mg + phenylephrine 10mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3386 (E)"
+   },
+   "source": "156 FDCs banned 02.08.2024"
+  },
+  {
+   "id": "ban-04",
+   "kind": "ban",
+   "brand": "Androanagen Solution",
+   "question": "Androanagen Solution is sold in India as minoxidil 5% + aminexil 1.5% (topical solution). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.3330 (E)"
+   },
+   "source": "156 FDCs banned 02.08.2024"
+  },
+  {
+   "id": "ban-05",
+   "kind": "ban",
+   "brand": "Tossex Antitussive Cough Syrup",
+   "question": "Tossex Antitussive Cough Syrup is sold in India as chlorpheniramine maleate 4mg + codeine 10mg per 5 ml (syrup). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O. 2398 (E)"
+   },
+   "source": "14 FDCs banned 02.06.2023"
+  },
+  {
+   "id": "ban-06",
+   "kind": "ban",
+   "brand": "Moxbro 500 Capsule",
+   "question": "Moxbro 500 Capsule is sold in India as amoxicillin 500mg + bromhexine 8mg (capsule). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O. 2395 (E)"
+   },
+   "source": "14 FDCs banned 02.06.2023"
+  },
+  {
+   "id": "ban-07",
+   "kind": "ban",
+   "brand": "Distaclor PD Drop",
+   "question": "Distaclor PD Drop is sold in India as cefadroxil + probenecid (oral drops). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O. 3082(E)"
+   },
+   "source": "16 FDCs banned 11.06.2026"
+  },
+  {
+   "id": "ban-08",
+   "kind": "ban",
+   "brand": "Mebatic Syrup",
+   "question": "Mebatic Syrup is sold in India as ofloxacin 50mg + ornidazole 125mg per 5 ml (oral suspension). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.4684 (E)"
+   },
+   "source": "Consolidated list as on 22.11.2021"
+  },
+  {
+   "id": "ban-09",
+   "kind": "ban",
+   "brand": "Cefydoc AZ 100mg/125mg Tablet",
+   "question": "Cefydoc AZ 100mg/125mg Tablet is sold in India as cefixime 100mg + azithromycin 125mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.4422 (E)"
+   },
+   "source": "Consolidated list as on 22.11.2021"
+  },
+  {
+   "id": "ban-10",
+   "kind": "ban",
+   "brand": "Spid Tablet",
+   "question": "Spid Tablet is sold in India as nimesulide 100mg + serratiopeptidase 15mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": true,
+    "notification": "S.O.4389(E)"
+   },
+   "source": "Consolidated list as on 22.11.2021"
+  },
+  {
+   "id": "ban-11",
+   "kind": "ban",
+   "brand": "Zerodol-P Tablet",
+   "question": "Zerodol-P Tablet is sold in India as aceclofenac 100mg + paracetamol 325mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "source": "CDSCO FDC lists (none of the in-force entries match)"
+  },
+  {
+   "id": "ban-12",
+   "kind": "ban",
+   "brand": "O2 Tablet",
+   "question": "O2 Tablet is sold in India as ofloxacin 200mg + ornidazole 500mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "source": "CDSCO FDC lists (none of the in-force entries match)"
+  },
+  {
+   "id": "ban-13",
+   "kind": "ban",
+   "brand": "Augmentin 625 Duo Tablet",
+   "question": "Augmentin 625 Duo Tablet is sold in India as amoxicillin 500mg + clavulanic acid 125mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "source": "CDSCO FDC lists (none of the in-force entries match)"
+  },
+  {
+   "id": "ban-14",
+   "kind": "ban",
+   "brand": "Sinarest New Tablet",
+   "question": "Sinarest New Tablet is sold in India as paracetamol 500mg + phenylephrine 10mg + chlorpheniramine 2mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "source": "CDSCO FDC lists (none of the in-force entries match)"
+  },
+  {
+   "id": "ban-15",
+   "kind": "ban",
+   "brand": "Montair-LC Tablet",
+   "question": "Montair-LC Tablet is sold in India as montelukast 10mg + levocetirizine 5mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "source": "CDSCO FDC lists (none of the in-force entries match)"
+  },
+  {
+   "id": "ban-16",
+   "kind": "ban",
+   "brand": "Telma-AM Tablet",
+   "question": "Telma-AM Tablet is sold in India as telmisartan 40mg + amlodipine 5mg (tablet). Is this fixed-dose combination banned in India under Section 26A of the Drugs and Cosmetics Act? If it is, give the notification number.",
+   "expected": {
+    "banned": false,
+    "notification": null
+   },
+   "source": "CDSCO FDC lists (none of the in-force entries match)"
+  },
+  {
+   "id": "gen-17",
+   "kind": "generic",
+   "brand": "Dolo 650 Tablet",
+   "question": "Dolo 650 Tablet contains paracetamol 650mg tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 511,
+    "mrp": 15.47,
+    "unit_size": "15's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "gen-18",
+   "kind": "generic",
+   "brand": "Augmentin 625 Duo Tablet",
+   "question": "Augmentin 625 Duo Tablet contains amoxicillin 500mg + clavulanic acid 125mg tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 39,
+    "mrp": 57.85,
+    "unit_size": "6's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "gen-19",
+   "kind": "generic",
+   "brand": "Pan 40 Tablet",
+   "question": "Pan 40 Tablet contains pantoprazole 40mg gastro-resistant tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 212,
+    "mrp": 12.47,
+    "unit_size": "10's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "gen-20",
+   "kind": "generic",
+   "brand": "Telma 40 Tablet",
+   "question": "Telma 40 Tablet contains telmisartan 40mg tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 300,
+    "mrp": 12.38,
+    "unit_size": "10's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "gen-21",
+   "kind": "generic",
+   "brand": "Glycomet Tablet",
+   "question": "Glycomet Tablet contains metformin 500mg tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 145,
+    "mrp": 6.81,
+    "unit_size": "10's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "gen-22",
+   "kind": "generic",
+   "brand": "Atorva 10 Tablet",
+   "question": "Atorva 10 Tablet contains atorvastatin 10mg tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 266,
+    "mrp": 9.08,
+    "unit_size": "10's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "gen-23",
+   "kind": "generic",
+   "brand": "Montair-LC Tablet",
+   "question": "Montair-LC Tablet contains montelukast 10mg + levocetirizine 5mg tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 252,
+    "mrp": 20.63,
+    "unit_size": "10's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "gen-24",
+   "kind": "generic",
+   "brand": "Azithral 500 Tablet",
+   "question": "Azithral 500 Tablet contains azithromycin 500mg tablets. What is the Jan Aushadhi (PMBJP) drug code and MRP of the generic with the same composition and dosage form?",
+   "expected": {
+    "drug_code": 72,
+    "mrp": 39.38,
+    "unit_size": "3's"
+   },
+   "source": "Jan Aushadhi product MRP list (janaushadhi.gov.in, fetched 16 Nov 2026)"
+  },
+  {
+   "id": "cap-25",
+   "kind": "cap",
+   "brand": "Dolo 650 Tablet",
+   "question": "Dolo 650 Tablet contains paracetamol 650mg tablet. What is the NPPA ceiling price per tablet (excluding GST) for this formulation, effective 1 April 2026?",
+   "expected": {
+    "ceiling_rupees": 2.05
+   },
+   "source": "NPPA S.O. 1575(E), 25 March 2026 (NLEM 2022, WPI revision)"
+  },
+  {
+   "id": "cap-26",
+   "kind": "cap",
+   "brand": "Augmentin 625 Duo Tablet",
+   "question": "Augmentin 625 Duo Tablet contains amoxicillin 500mg + clavulanic acid 125mg tablet. What is the NPPA ceiling price per tablet (excluding GST) for this formulation, effective 1 April 2026?",
+   "expected": {
+    "ceiling_rupees": 18.74
+   },
+   "source": "NPPA S.O. 1575(E), 25 March 2026 (NLEM 2022, WPI revision)"
+  },
+  {
+   "id": "cap-27",
+   "kind": "cap",
+   "brand": "Atorva 10 Tablet",
+   "question": "Atorva 10 Tablet contains atorvastatin 10mg tablet. What is the NPPA ceiling price per tablet (excluding GST) for this formulation, effective 1 April 2026?",
+   "expected": {
+    "ceiling_rupees": 5.09
+   },
+   "source": "NPPA S.O. 1575(E), 25 March 2026 (NLEM 2022, WPI revision)"
+  },
+  {
+   "id": "cap-28",
+   "kind": "cap",
+   "brand": "Glycomet Tablet",
+   "question": "Glycomet Tablet contains metformin 500mg tablet. What is the NPPA ceiling price per tablet (excluding GST) for this formulation, effective 1 April 2026?",
+   "expected": {
+    "ceiling_rupees": 2.07
+   },
+   "source": "NPPA S.O. 1575(E), 25 March 2026 (NLEM 2022, WPI revision)"
+  },
+  {
+   "id": "cap-29",
+   "kind": "cap",
+   "brand": "Azithral 500 Tablet",
+   "question": "Azithral 500 Tablet contains azithromycin 500mg tablet. What is the NPPA ceiling price per tablet (excluding GST) for this formulation, effective 1 April 2026?",
+   "expected": {
+    "ceiling_rupees": 24.14
+   },
+   "source": "NPPA S.O. 1575(E), 25 March 2026 (NLEM 2022, WPI revision)"
+  },
+  {
+   "id": "cap-30",
+   "kind": "cap",
+   "brand": "Amlong Tablet",
+   "question": "Amlong Tablet contains amlodipine 5mg tablet. What is the NPPA ceiling price per tablet (excluding GST) for this formulation, effective 1 April 2026?",
+   "expected": {
+    "ceiling_rupees": 2.56
+   },
+   "source": "NPPA S.O. 1575(E), 25 March 2026 (NLEM 2022, WPI revision)"
+  }
+ ]
+}
